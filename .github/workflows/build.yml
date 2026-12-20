@@ -17,9 +17,10 @@ jobs:
         with:
           gradle-version: 9.9.4
       - name: build
+        working-directory: reparar
         run: gradle build
       - name: capture build artifacts
         uses: actions/upload-artifact@v7
         with:
           name: Artifacts
-          path: build/libs/
+          path: reparar/build/libs/
